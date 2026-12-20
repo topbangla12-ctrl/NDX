@@ -1,0 +1,15 @@
+{
+  "name": "ndx-admin-server",
+  "version": "1.0.0",
+  "description": "Self-hosted Admin Command Deck server for Railway (replaces Firebase Realtime Database)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
